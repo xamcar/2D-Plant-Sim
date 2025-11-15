@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PlantData" load_steps=5 format=3 uid="uid://cdvbdau7cmlwq"]
+
+[ext_resource type="Script" uid="uid://84b1a5t51vdg" path="res://scenes/PlantData.gd" id="1_3cnlr"]
+[ext_resource type="Texture2D" uid="uid://7nyl8doo6xwh" path="res://picture/salatalik_03_meyve.png" id="2_0sfon"]
+[ext_resource type="Texture2D" uid="uid://2n0f1bl7iyuu" path="res://picture/salatalik_02_gelisim.png" id="3_ljjov"]
+[ext_resource type="Texture2D" uid="uid://7qobcid1toti" path="res://picture/salatalik_01_tohum.png" id="4_flqi4"]
+
+[resource]
+script = ExtResource("1_3cnlr")
+plant_name = "Salatalık"
+growth_time = 15.0
+texture_seed = ExtResource("4_flqi4")
+texture_mature = ExtResource("3_ljjov")
+texture_fruit = ExtResource("2_0sfon")
+metadata/_custom_type_script = "uid://84b1a5t51vdg"

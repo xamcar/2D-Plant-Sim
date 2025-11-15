@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://cunh0msxklkip"]
+
+[ext_resource type="Texture2D" uid="uid://cnhratugmb6g8" path="res://picture/toprak.png" id="1_sc855"]
+[ext_resource type="Script" uid="uid://bbq3x6gwveff5" path="res://scenes/GrowingPlot.gd" id="2_2pvra"]
+
+[node name="PanelContainer" type="PanelContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("2_2pvra")
+
+[node name="SoilVisual" type="TextureRect" parent="."]
+layout_mode = 2
+texture = ExtResource("1_sc855")
+
+[node name="PlantVisual" type="TextureRect" parent="SoilVisual"]
+visible = false
+texture_filter = 1
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 4
+
+[node name="GrowthTimer" type="Timer" parent="."]
+one_shot = true

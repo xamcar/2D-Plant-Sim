@@ -1,0 +1,88 @@
+[gd_scene load_steps=6 format=3 uid="uid://7xx6cdyo7lti"]
+
+[ext_resource type="Script" uid="uid://bofx0ca307cky" path="res://scenes/PlotControl.gd" id="1_rwjub"]
+[ext_resource type="Texture2D" uid="uid://c8nec5l0bx8nn" path="res://picture/hud_wood_bg.png" id="2_wood"]
+[ext_resource type="Texture2D" uid="uid://dnqwecgd1vfy8" path="res://picture/icon_water.png" id="3_water"]
+[ext_resource type="Texture2D" uid="uid://dijbvhyy8pbfi" path="res://picture/icon_temp.png" id="4_temp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wood"]
+texture = ExtResource("2_wood")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[node name="PlotControl" type="PanelContainer"]
+offset_right = 1150.0
+offset_bottom = 309.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wood")
+script = ExtResource("1_rwjub")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="PlantLabel" type="Label" parent="MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+vertical_alignment = 1
+
+[node name="HBoxContainer_Water" type="HBoxContainer" parent="MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+
+[node name="IconWater" type="TextureRect" parent="MarginContainer/HBoxContainer/HBoxContainer_Water"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("3_water")
+expand_mode = 1
+
+[node name="VBoxContainer_Water" type="VBoxContainer" parent="MarginContainer/HBoxContainer/HBoxContainer_Water"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="WaterLabel" type="Label" parent="MarginContainer/HBoxContainer/HBoxContainer_Water/VBoxContainer_Water"]
+layout_mode = 2
+
+[node name="WaterSlider" type="HSlider" parent="MarginContainer/HBoxContainer/HBoxContainer_Water/VBoxContainer_Water"]
+layout_mode = 2
+
+[node name="HBoxContainer_Temp" type="HBoxContainer" parent="MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+
+[node name="IconTemp" type="TextureRect" parent="MarginContainer/HBoxContainer/HBoxContainer_Temp"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("4_temp")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="VBoxContainer_Temp" type="VBoxContainer" parent="MarginContainer/HBoxContainer/HBoxContainer_Temp"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="TempLabel" type="Label" parent="MarginContainer/HBoxContainer/HBoxContainer_Temp/VBoxContainer_Temp"]
+layout_mode = 2
+
+[node name="TempSlider" type="HSlider" parent="MarginContainer/HBoxContainer/HBoxContainer_Temp/VBoxContainer_Temp"]
+layout_mode = 2

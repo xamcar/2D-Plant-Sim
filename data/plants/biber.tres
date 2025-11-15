@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="PlantData" load_steps=5 format=3 uid="uid://cnv52usutgasr"]
+
+[ext_resource type="Script" uid="uid://84b1a5t51vdg" path="res://scenes/PlantData.gd" id="1_27j7p"]
+[ext_resource type="Texture2D" uid="uid://em4tnxukjelm" path="res://picture/biber_03_meyve.png" id="2_ugksr"]
+[ext_resource type="Texture2D" uid="uid://burt4sovckkyd" path="res://picture/biber_02_gelisim.png" id="3_pomty"]
+[ext_resource type="Texture2D" uid="uid://cjlhcqpyhw2av" path="res://picture/biber_01_tohum.png" id="4_63v6i"]
+
+[resource]
+script = ExtResource("1_27j7p")
+plant_name = "Yeşil Biber"
+water_need = 0.4
+ideal_temp = 30.0
+texture_seed = ExtResource("4_63v6i")
+texture_mature = ExtResource("3_pomty")
+texture_fruit = ExtResource("2_ugksr")
+metadata/_custom_type_script = "uid://84b1a5t51vdg"

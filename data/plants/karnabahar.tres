@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="PlantData" load_steps=5 format=3 uid="uid://dlr28jxsjro7d"]
+
+[ext_resource type="Script" uid="uid://84b1a5t51vdg" path="res://scenes/PlantData.gd" id="1_46l04"]
+[ext_resource type="Texture2D" uid="uid://cq1uxxjme6kt3" path="res://picture/karnabahar_03_meyve.png" id="2_4ps05"]
+[ext_resource type="Texture2D" uid="uid://c5amul2n2e5wi" path="res://picture/karnabahar_02_gelisim.png" id="3_vpd10"]
+[ext_resource type="Texture2D" uid="uid://dtei07ycq5n5x" path="res://picture/karnabahar_01_tohum.png" id="4_wr056"]
+
+[resource]
+script = ExtResource("1_46l04")
+plant_name = "Karnabahar"
+growth_time = 8.0
+ideal_temp = 28.0
+texture_seed = ExtResource("4_wr056")
+texture_mature = ExtResource("3_vpd10")
+texture_fruit = ExtResource("2_4ps05")
+metadata/_custom_type_script = "uid://84b1a5t51vdg"

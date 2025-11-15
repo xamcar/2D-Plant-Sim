@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://cnc4ycdkdbs0d"]
+
+[ext_resource type="Script" uid="uid://ccfqbfxgqmvr8" path="res://scenes/SeedItem.gd" id="1_y5scc"]
+
+[node name="SeedItem" type="PanelContainer"]
+offset_right = 94.0
+offset_bottom = 94.0
+script = ExtResource("1_y5scc")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 2
+size_flags_vertical = 1
+text = "PlaceHolder"

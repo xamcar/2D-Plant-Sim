@@ -1,0 +1,162 @@
+[gd_scene load_steps=27 format=3 uid="uid://c3p0c5rdncgig"]
+
+[ext_resource type="Script" uid="uid://dayvvfgg31t27" path="res://scenes/Main.gd" id="1_0wfyh"]
+[ext_resource type="Resource" uid="uid://8yxn1o384x64" path="res://data/plants/uzum.tres" id="2_ya4ey"]
+[ext_resource type="Resource" uid="uid://cnv52usutgasr" path="res://data/plants/biber.tres" id="3_eb6dy"]
+[ext_resource type="Resource" uid="uid://bncpeynsptcuw" path="res://data/plants/balkabak.tres" id="4_trceg"]
+[ext_resource type="Resource" uid="uid://deo0ef438kixi" path="res://data/plants/kabak.tres" id="5_a8y0u"]
+[ext_resource type="Resource" uid="uid://dfb812ko81ypq" path="res://data/plants/havuc.tres" id="6_jkv2x"]
+[ext_resource type="Resource" uid="uid://djpwlngsiku75" path="res://data/plants/ananas.tres" id="7_jbj1t"]
+[ext_resource type="Resource" uid="uid://dlr28jxsjro7d" path="res://data/plants/karnabahar.tres" id="8_muem4"]
+[ext_resource type="Resource" uid="uid://cdvbdau7cmlwq" path="res://data/plants/salatalik.tres" id="9_dp3eg"]
+[ext_resource type="Resource" uid="uid://t5r7boll0p6v" path="res://data/plants/kirmizibiber.tres" id="10_0ld40"]
+[ext_resource type="PackedScene" uid="uid://7xx6cdyo7lti" path="res://scenes/PlotControl.tscn" id="11_eb6dy"]
+[ext_resource type="PackedScene" uid="uid://cunh0msxklkip" path="res://scenes/GrowingPlot.tscn" id="11_trceg"]
+[ext_resource type="Texture2D" uid="uid://dj47bkhu42xec" path="res://picture/wood_floor.jpg" id="13_trceg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o5qli"]
+bg_color = Color(0.69038934, 0.59769726, 0.16203728, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eb6dy"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_trceg"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8y0u"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jkv2x"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jbj1t"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_muem4"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dp3eg"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0ld40"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gqmmt"]
+resource_local_to_scene = true
+bg_color = Color(0.54509807, 0.27058825, 0.07450981, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a8y0u"]
+texture = ExtResource("13_trceg")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jkv2x"]
+texture = ExtResource("13_trceg")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jbj1t"]
+texture = ExtResource("13_trceg")
+
+[node name="Main" type="Node2D" groups=["main_manager"]]
+script = ExtResource("1_0wfyh")
+all_plant_data = Array[Resource]([ExtResource("2_ya4ey"), ExtResource("3_eb6dy"), ExtResource("4_trceg"), ExtResource("5_a8y0u"), ExtResource("6_jkv2x"), ExtResource("7_jbj1t"), ExtResource("8_muem4"), ExtResource("9_dp3eg"), ExtResource("10_0ld40")])
+
+[node name="UI_Layer" type="CanvasLayer" parent="."]
+
+[node name="Root_UI" type="VBoxContainer" parent="UI_Layer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HUD_Panel" type="PanelContainer" parent="UI_Layer/Root_UI"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_styles/panel = SubResource("StyleBoxFlat_o5qli")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI_Layer/Root_UI/HUD_Panel"]
+layout_mode = 2
+
+[node name="PlotControl" parent="UI_Layer/Root_UI/HUD_Panel" instance=ExtResource("11_eb6dy")]
+visible = false
+z_index = 5
+layout_mode = 2
+
+[node name="H_Main_Content" type="HBoxContainer" parent="UI_Layer/Root_UI"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Growing_Area_Panel" type="PanelContainer" parent="UI_Layer/Root_UI/H_Main_Content"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GridContainer" type="GridContainer" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel" groups=["main_manager"]]
+layout_mode = 2
+columns = 3
+
+[node name="PanelContainer" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_eb6dy")
+
+[node name="PanelContainer2" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_trceg")
+
+[node name="PanelContainer3" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_a8y0u")
+
+[node name="PanelContainer4" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jkv2x")
+
+[node name="PanelContainer5" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jbj1t")
+
+[node name="PanelContainer6" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_muem4")
+
+[node name="PanelContainer7" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dp3eg")
+
+[node name="PanelContainer8" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_0ld40")
+
+[node name="PanelContainer9" parent="UI_Layer/Root_UI/H_Main_Content/Growing_Area_Panel/GridContainer" instance=ExtResource("11_trceg")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gqmmt")
+
+[node name="Right_Sidebar" type="VBoxContainer" parent="UI_Layer/Root_UI/H_Main_Content"]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="VBox_Offers" type="VBoxContainer" parent="UI_Layer/Root_UI/H_Main_Content/Right_Sidebar"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="UI_Layer/Root_UI/H_Main_Content/Right_Sidebar/VBox_Offers"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_a8y0u")
+
+[node name="PanelContainer2" type="PanelContainer" parent="UI_Layer/Root_UI/H_Main_Content/Right_Sidebar/VBox_Offers"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_jkv2x")
+
+[node name="PanelContainer3" type="PanelContainer" parent="UI_Layer/Root_UI/H_Main_Content/Right_Sidebar/VBox_Offers"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_jbj1t")

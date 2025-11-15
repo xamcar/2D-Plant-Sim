@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PlantData" load_steps=5 format=3 uid="uid://deo0ef438kixi"]
+
+[ext_resource type="Script" uid="uid://84b1a5t51vdg" path="res://scenes/PlantData.gd" id="1_uj3qr"]
+[ext_resource type="Texture2D" uid="uid://bpx51jxuh53b8" path="res://picture/kabak_03_meyve.png" id="2_jbdn4"]
+[ext_resource type="Texture2D" uid="uid://b1jmeimfrrass" path="res://picture/kabak_02_gelisim.png" id="3_gr2iv"]
+[ext_resource type="Texture2D" uid="uid://dha7e0ael1g12" path="res://picture/kabak_01_tohum.png" id="4_hxi0w"]
+
+[resource]
+script = ExtResource("1_uj3qr")
+plant_name = "Kabak"
+growth_time = 25.0
+water_need = 0.7
+ideal_temp = 22.0
+texture_seed = ExtResource("4_hxi0w")
+texture_mature = ExtResource("3_gr2iv")
+texture_fruit = ExtResource("2_jbdn4")
+metadata/_custom_type_script = "uid://84b1a5t51vdg"

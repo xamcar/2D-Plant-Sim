@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PlantData" load_steps=5 format=3 uid="uid://t5r7boll0p6v"]
+
+[ext_resource type="Script" uid="uid://84b1a5t51vdg" path="res://scenes/PlantData.gd" id="1_q8vjd"]
+[ext_resource type="Texture2D" uid="uid://xhydx6rt7v7f" path="res://picture/kirmizibiber_03_meyve.png" id="2_gxssd"]
+[ext_resource type="Texture2D" uid="uid://20rv3q5jy5f2" path="res://picture/kirmizibiber_02_gelisim.png" id="3_0a5jm"]
+[ext_resource type="Texture2D" uid="uid://cxnfs030p6xc4" path="res://picture/kirmizibiber_01_tohum.png" id="4_rjcjp"]
+
+[resource]
+script = ExtResource("1_q8vjd")
+plant_name = "Kırmızı Biber"
+growth_time = 30.0
+water_need = 0.9
+ideal_temp = 15.0
+texture_seed = ExtResource("4_rjcjp")
+texture_mature = ExtResource("3_0a5jm")
+texture_fruit = ExtResource("2_gxssd")
+metadata/_custom_type_script = "uid://84b1a5t51vdg"

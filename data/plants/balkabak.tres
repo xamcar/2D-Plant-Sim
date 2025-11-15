@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PlantData" load_steps=5 format=3 uid="uid://bncpeynsptcuw"]
+
+[ext_resource type="Script" uid="uid://84b1a5t51vdg" path="res://scenes/PlantData.gd" id="1_k1jvd"]
+[ext_resource type="Texture2D" uid="uid://csukbue4b0c38" path="res://picture/balkabak_03_meyve.png" id="2_pgejb"]
+[ext_resource type="Texture2D" uid="uid://b2wamgy2ctypa" path="res://picture/balkabak_02_gelisim.png" id="3_nddru"]
+[ext_resource type="Texture2D" uid="uid://ddbt3gwwaty0k" path="res://picture/balkabak_01_tohum.png" id="4_x8tf2"]
+
+[resource]
+script = ExtResource("1_k1jvd")
+plant_name = "Bal Kabağı"
+growth_time = 12.0
+water_need = 0.5
+ideal_temp = 20.0
+texture_seed = ExtResource("4_x8tf2")
+texture_mature = ExtResource("3_nddru")
+texture_fruit = ExtResource("2_pgejb")
+metadata/_custom_type_script = "uid://84b1a5t51vdg"

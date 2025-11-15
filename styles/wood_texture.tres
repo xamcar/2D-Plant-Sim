@@ -1,0 +1,6 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://d2hfbap3bna3"]
+
+[ext_resource type="Texture2D" uid="uid://dj47bkhu42xec" path="res://picture/wood_floor.jpg" id="1_l3m0o"]
+
+[resource]
+texture = ExtResource("1_l3m0o")

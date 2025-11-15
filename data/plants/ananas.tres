@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PlantData" load_steps=5 format=3 uid="uid://djpwlngsiku75"]
+
+[ext_resource type="Script" uid="uid://84b1a5t51vdg" path="res://scenes/PlantData.gd" id="1_gbthq"]
+[ext_resource type="Texture2D" uid="uid://bssb401c6dnlr" path="res://picture/ananas_03_meyve.png" id="2_gja1t"]
+[ext_resource type="Texture2D" uid="uid://h270dnjghcgu" path="res://picture/ananas_02_gelisim.png" id="3_xlf47"]
+[ext_resource type="Texture2D" uid="uid://chm80154ka1ty" path="res://picture/ananas_01_tohum.png" id="4_sjyeq"]
+
+[resource]
+script = ExtResource("1_gbthq")
+plant_name = "Tropikal Ananas"
+growth_time = 50.0
+water_need = 0.1
+ideal_temp = 35.0
+texture_seed = ExtResource("4_sjyeq")
+texture_mature = ExtResource("3_xlf47")
+texture_fruit = ExtResource("2_gja1t")
+metadata/_custom_type_script = "uid://84b1a5t51vdg"

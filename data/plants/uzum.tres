@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PlantData" load_steps=5 format=3 uid="uid://8yxn1o384x64"]
+
+[ext_resource type="Script" uid="uid://84b1a5t51vdg" path="res://scenes/PlantData.gd" id="1_sbjvn"]
+[ext_resource type="Texture2D" uid="uid://by06lr5wabtvs" path="res://picture/uzum_01_tohum.png" id="2_seed"]
+[ext_resource type="Texture2D" uid="uid://bx10lwauxcqct" path="res://picture/uzum_02_gelisim.png" id="3_mature"]
+[ext_resource type="Texture2D" uid="uid://cbd3hu2vh42t3" path="res://picture/uzum_03_meyve.png" id="4_fruit"]
+
+[resource]
+script = ExtResource("1_sbjvn")
+plant_name = "Kara Üzüm"
+growth_time = 40.0
+water_need = 0.3
+ideal_temp = 24.0
+texture_seed = ExtResource("2_seed")
+texture_mature = ExtResource("3_mature")
+texture_fruit = ExtResource("4_fruit")
+metadata/_custom_type_script = "uid://84b1a5t51vdg"
